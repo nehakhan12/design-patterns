@@ -16,5 +16,33 @@ The following UML diagram represents the design of the system using a factory in
 - Bulb and Lock are abstract products with usage properties (powerUsage or batteryUsage)
 - BulbA/BulbB and LockA/LockB are the concrete product implementations
 
+
+### Test Driver
+
+The 'Client' class acts as the **manual test harness** for the Abstract Factory implementation.  
+It verifies that each brand-specific factory can create the correct products and that usage values are set from an external data file.
+
+#### Main Test Steps
+The 'main' method performs the following actions:
+
+1. **Create a Brand A Bulb**
+    - Instantiates BrandAFactory
+    - Calls createBulb() to obtain a bulb object
+    - Reads power usage from device_usage.txt and calls setUsage() on the bulb
+    - Prints the bulb’s power consumption to confirm the correct value was loaded
+
+2. **Create a Brand B Lock**
+    - Instantiates BrandBFactory
+    - Calls createLock() to obtain a lock object
+    - Reads battery usage from device_usage.txt and calls setUsage()
+    - Prints the lock’s battery consumption to confirm the correct value was printed
+
+3. **Factory Method Verification**
+    - By calling setUsage() on each product after creation, the client demonstrates the **Factory Method** pattern for setting usage values separately from object construction
+
+#### Expected Output
+A successful run prints the power usage of the Brand A bulb and the battery usage of the Brand B lock, matching the values in device_usage.txt  
+
 ### Sample Output
 ![Output test](images/test_output.png)
+

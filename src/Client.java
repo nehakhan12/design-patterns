@@ -16,14 +16,14 @@ public class Client {
 
     private void loadUsageFromFile() {
         try {
-            Scanner scanner = new Scanner(new File("../device_usage.txt"));
+            Scanner scanner = new Scanner(new File("./device_usage.txt"));
             usageValues = new int[4];
             for (int i = 0; i < 4; i++) {
                 usageValues[i] = scanner.nextInt();
             }
             scanner.close();
         } catch (Exception e) {
-            // Default values if file reading fails
+            // default values if file reading fails
             usageValues = new int[]{60, 75, 20, 30};
         }
     }
