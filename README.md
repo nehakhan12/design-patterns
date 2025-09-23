@@ -44,5 +44,11 @@ The 'main' method performs the following actions:
 A successful run prints the power usage of the Brand A bulb and the battery usage of the Brand B lock, matching the values in device_usage.txt  
 
 ### Sample Output
+For the values: 60
+75
+20
+30 in device_usage.txt:
+
 ![Output test](images/test_output.png)
+
 
