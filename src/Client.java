@@ -16,7 +16,7 @@ public class Client {
 
     private void loadUsageFromFile() {
         try {
-            Scanner scanner = new Scanner(new File("du.txt"));
+            Scanner scanner = new Scanner(new File("../device_usage.txt"));
             usageValues = new int[4];
             for (int i = 0; i < 4; i++) {
                 usageValues[i] = scanner.nextInt();
@@ -72,12 +72,12 @@ public class Client {
         client.createBulb();
         client.displayBulbInfo();
 
-        System.out.println("Testing Brand B Factory");
+        System.out.println("\nTesting Brand B Factory");
         client.configureDevice(new BrandBFactory());
         client.createLock();
         client.displayLockInfo();
 
-        System.out.println("Additional Testing");
+        System.out.println("\nAdditional Testing");
         SmartDevFactory brandAFactory = new BrandAFactory();
         SmartDevFactory brandBFactory = new BrandBFactory();
 
